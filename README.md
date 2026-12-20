@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:164E63,100:00D9FF&height=200&section=header&text=Kayce%20Nguyen&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=52" width="100%" alt="Kayce Nguyen" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=520&height=35&lines=Building+what+I+need%2C+with+AI's+help." alt="Building what I need, with AI's help." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1600&color=00D9FF&center=true&vCenter=true&width=640&height=40&lines=Building+what+I+need%2C+with+AI's+help." alt="Building what I need, with AI's help." />
 
 <br/>
 
@@ -61,28 +61,17 @@
 
 <h3>🛠️ How I Work</h3>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>1</h2>
-      <b>Figure out what I need</b>
-    </td>
-    <td align="center" width="33%">
-      <h2>2</h2>
-      <b>Use AI to help build it</b>
-    </td>
-    <td align="center" width="33%">
-      <h2>3</h2>
-      <b>Test and adjust until it works</b>
-    </td>
-  </tr>
-</table>
+<p>
+  <code>1</code>&nbsp;&nbsp;Figure out what I need<br/>
+  <code>2</code>&nbsp;&nbsp;Use AI to help build it<br/>
+  <code>3</code>&nbsp;&nbsp;Test and adjust until it works
+</p>
 
 <br/>
 
-📍 Vietnam
+<p>📍 Vietnam</p>
 
-<br/><br/>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D9FF,100:0F172A&height=90&section=footer" width="100%" alt="" />
 
