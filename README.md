@@ -1,118 +1,89 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:164E63,100:00D9FF&height=180&section=header&text=Kayce%20Nguyen&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,50:164E63,100:00D9FF&height=200&section=header&text=Kayce%20Nguyen&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=52" width="100%" alt="Kayce Nguyen" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=520&height=35&lines=Building+what+I+need%2C+with+AI's+help." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=520&height=35&lines=Building+what+I+need%2C+with+AI's+help." alt="Building what I need, with AI's help." />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/kayce310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=kayce310&color=0F172A&style=for-the-badge&label=PROFILE+VIEWS" height="28" alt="Profile views" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D9FF,100:0F172A&height=2&width=1000" width="72%" alt="" />
+
+<h3>👋 About</h3>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=kayce310&color=0F172A&style=for-the-badge&label=PROFILE+VIEWS" height="28"/>
-  &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/kayce310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>
+  <b>Not a professional developer.</b><br/>
+  <sub>I just build the things I actually need.</sub>
 </p>
 
-</div>
+<p>
+  FreeRoute exists because I needed a simple way to use multiple free AI providers without interruptions.<br/>
+  I figure out what I need — AI helps me build it.
+</p>
 
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D9FF,100:0F172A&height=2&width=1000" width="72%" alt="" />
 
-### 👋 About
+<h3>🔧 Tools &amp; Tech Stack</h3>
 
-Not a professional developer.
-I just build the things I actually need.
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+</p>
 
-FreeRoute exists because I needed a simple way to use multiple free AI providers without interruptions. I figure out what I need — AI helps me build it.
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/AI%20Agents-0F172A?style=for-the-badge&logo=openai&logoColor=00D9FF" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D9FF,100:0F172A&height=2&width=1000" width="72%" alt="" />
 
-### 📦 Featured Projects
+<h3>📊 GitHub Stats</h3>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=kayce310&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0F172A&title_color=00D9FF&icon_color=00D9FF&border_radius=10" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayce310&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=00D9FF&border_radius=10" height="165" alt="Top languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=kayce310&theme=tokyonight&hide_border=true&background=0F172A&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border_radius=10" alt="Streak stats" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:00D9FF,100:0F172A&height=2&width=1000" width="72%" alt="" />
+
+<h3>🛠️ How I Work</h3>
 
 <table>
-<tr>
-<td valign="top" width="50%">
-
-**🔀 [FreeRoute](https://github.com/kayce310/FreeRoute)**
-<small>Public · TypeScript · Node.js · SQLite</small>
-
-A flexible routing system with clean architecture and bilingual support.
-
-</td>
-<td valign="top" width="50%">
-
-**🤖 AI-Agent**
-<small>Private · TypeScript</small>
-
-A framework I use for automating dev tasks with AI agents.
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-**✈️ OVAP-X1-Framework**
-<small>Private · C++ · UAV · PX4</small>
-
-An installer integrating a UAV into PX4-Autopilot.
-
-</td>
-<td valign="top" width="50%">
-
-**🎮 OVAP-X1-Flight-Control**
-<small>Private · MATLAB</small>
-
-Flight control system for the OVAP-X1.
-
-</td>
-</tr>
+  <tr>
+    <td align="center" width="33%">
+      <h2>1</h2>
+      <b>Figure out what I need</b>
+    </td>
+    <td align="center" width="33%">
+      <h2>2</h2>
+      <b>Use AI to help build it</b>
+    </td>
+    <td align="center" width="33%">
+      <h2>3</h2>
+      <b>Test and adjust until it works</b>
+    </td>
+  </tr>
 </table>
 
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
+<br/>
 
-### 🔧 Tools & Tech Stack
+📍 Vietnam
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB"/>
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-0F172A?style=for-the-badge&logo=openai&logoColor=00D9FF" alt="AI Agents"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
-
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kayce310&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0F172A&title_color=00D9FF&icon_color=00D9FF&border_radius=10" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayce310&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=00D9FF&border_radius=10" alt="Top Langs"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kayce310&theme=tokyonight&hide_border=true&background=0F172A&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&border_radius=10" alt="Streak Stats"/>
-</p>
-
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
-
-### 🛠️ How I Work
-
-<div align="center">
-
-1. Figure out what I need
-2. Use AI to help build it
-3. Test and adjust until it works
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D9FF,100:0F172A&height=90&section=footer" width="100%" alt="" />
 
 </div>
-
-<hr style="border: none; height: 1px; background: linear-gradient(90deg, transparent, #00D9FF33, #00D9FF, #00D9FF33, transparent); margin: 2rem auto; width: 60%;" />
-
-<p align="center">
-  <sub>📍 Vietnam</sub>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D9FF,100:0F172A&height=90&section=footer" width="100%" alt=""/>
-</p>
